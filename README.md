@@ -77,7 +77,7 @@ Currently working as a Software Engineer while exploring opportunities to grow i
       <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
       <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST API"/>
       <br/><br/>
-      <sub>Currently exploring MQTT, PostgreSQL, Prisma, and pgvector.</sub>
+      <sub>Currently exploring MQTT & sensor telemetry.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Backend & Database</strong><br/><br/>
@@ -87,7 +87,7 @@ Currently working as a Software Engineer while exploring opportunities to grow i
       <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma ORM"/>
       <br/><br/>
-      <sub>Currently exploring MQTT, PostgreSQL, Prisma, and pgvector.</sub>
+      <sub>Currently exploring PostgreSQL, Prisma, and pgvector.</sub>
     </td>
   </tr>
   <tr>
