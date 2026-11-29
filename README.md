@@ -77,7 +77,7 @@ Currently working as a Software Engineer while exploring opportunities to grow i
       <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
       <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST API"/>
       <br/><br/>
-      <sub>Sensors, actuators, device telemetry & hardware integration.</sub>
+      <sub>Currently exploring MQTT, PostgreSQL, Prisma, and pgvector.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Backend & Database</strong><br/><br/>
@@ -86,6 +86,8 @@ Currently working as a Software Engineer while exploring opportunities to grow i
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
       <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma ORM"/>
+      <br/><br/>
+      <sub>Currently exploring MQTT, PostgreSQL, Prisma, and pgvector.</sub>
     </td>
   </tr>
   <tr>
@@ -116,7 +118,7 @@ Currently working as a Software Engineer while exploring opportunities to grow i
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ IoT Ecosystems</h3>
-      Building connected hardware solutions using ESP32, sensors, actuators, MQTT, and modern web dashboards.
+      Prototyping hardware fundamentals with ESP32, C++, sensors, learning telemetry dashboards, and modern web dashboards.
     </td>
     <td width="50%" valign="top">
       <h3>🤖 Applied AI</h3>
