@@ -10,7 +10,6 @@
 
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/Software_Engineer-Taru_Digital_Kreatif-2E86AB?style=flat-square" alt="Software Engineer" />
   <img src="https://img.shields.io/badge/IoT_%26_Embedded-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="IoT and Embedded Systems" />
   <img src="https://img.shields.io/badge/Applied_AI-06B6D4?style=flat-square&logo=googlecloud&logoColor=white" alt="Applied AI" />
 
@@ -30,8 +29,8 @@
 $ cat ~/.profile_info
 
 name:       Zamzami Ahmad
-role:       Software Engineer @ PT Taru Digital Kreatif
-education:  Informatics Engineering @ Universitas Battuta
+role:       Software Engineer
+education:  Informatics @ Universitas Battuta
 location:   Medan, Indonesia 🇮🇩
 
 focus:      Hardware-Software Integration
