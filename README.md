@@ -28,7 +28,7 @@
 $ cat ~/.profile_info
 
 name:       Zamzami Ahmad
-role:       Software Engineer
+role:       Informatics Student & Builder
 education:  Informatics @ Universitas Battuta
 location:   Medan, Indonesia 🇮🇩
 
@@ -42,8 +42,6 @@ status:     [Active, Building IoT Ecosystems & Open to Connect]
 ```
 
 I build practical software solutions that connect **hardware, modern web technologies, and applied AI**. My interests include embedded systems, IoT telemetry dashboards, AI-powered applications, and scalable web development.
-
-Currently working as a Software Engineer while exploring opportunities to grow in software and IoT engineering ecosystem.
 
 ---
 
