@@ -36,7 +36,7 @@ focus:      Web Fundamentals (HTML, CSS, JS DOM)
             C++ & ESP32 Basics (DHT11, OLED)
             Japanese Language (JLPT N5 in progress)
 
-target:     Web & IoT Engineering Opportunities (2029)
+target:     Web & IoT Engineering Opportunities
 
 status:     [Active, Learning in Public & Building Step by Step]
 ```
@@ -77,7 +77,7 @@ I am a 3rd-semester Informatics student documenting my journey of strengthening 
       <sub>Prototyping basic sensor readings & serial monitoring.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Exploring Next (2027 Roadmap)</strong><br/><br/>
+      <strong>Exploring Next</strong><br/><br/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
       <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -111,7 +111,7 @@ I am a 3rd-semester Informatics student documenting my journey of strengthening 
       Daily Anki reviews and Kana practice with gradual immersion toward working in Japan.
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ 2027 Next Milestones</h3>
+      <h3>Next Milestones</h3>
       Connecting ESP32 data to a Node.js + SQL CRUD API, then upgrading the dashboard with React / Next.js.
     </td>
   </tr>
