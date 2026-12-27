@@ -33,7 +33,7 @@ education:  Informatics @ Universitas Battuta
 location:   Medan, Indonesia 🇮🇩
 
 focus:      Web Fundamentals (HTML, CSS, JS DOM)
-            C++ & ESP32 Basics (DHT11, OLED)
+            C++ & ESP32 Basics (Sensors)
             Japanese Language (JLPT N5 in progress)
 
 target:     Web & IoT Engineering Opportunities
@@ -72,7 +72,7 @@ I am a 3rd-semester Informatics student documenting my journey of strengthening 
       <strong>IoT & Hardware (Basics)</strong><br/><br/>
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
       <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino IDE"/>
-      <img src="https://img.shields.io/badge/DHT11_%26_OLED-009688?style=flat-square&logo=microchip&logoColor=white" alt="DHT11 and OLED"/>
+      <img src="https://img.shields.io/badge/Sensors-009688?style=flat-square&logo=microchip&logoColor=white" alt="DHT11 and OLED"/>
       <br/><br/>
       <sub>Prototyping basic sensor readings & serial monitoring.</sub>
     </td>
@@ -111,7 +111,7 @@ I am a 3rd-semester Informatics student documenting my journey of strengthening 
       Daily Anki reviews and Kana practice with gradual immersion toward working in Japan.
     </td>
     <td width="50%" valign="top">
-      <h3>Next Milestones</h3>
+      <h3>🚀 Next Milestones</h3>
       Connecting ESP32 data to a Node.js + SQL CRUD API, then upgrading the dashboard with React / Next.js.
     </td>
   </tr>
